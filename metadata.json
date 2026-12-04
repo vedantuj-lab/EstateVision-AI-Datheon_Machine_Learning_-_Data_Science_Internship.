@@ -1,0 +1,6 @@
+{
+  "name": "EstateVision AI",
+  "description": "Real Estate Intelligence and Housing Price Prediction Platform powered by California Housing regression modeling, hyperparameter optimization, and SHAP explainability.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
